@@ -1,0 +1,87 @@
+Version: `54.243.0`
+
+CSV file | ID | Since
+-- | -- | --
+csv_logic/locales.csv | 1 | TO BE FILLED
+csv_client/billing_packages.csv | 2 | TO BE FILLED
+csv_logic/globals.csv | 3 | TO BE FILLED
+csv_client/sounds.csv | 4 | TO BE FILLED
+csv_logic/resources.csv | 5 | TO BE FILLED
+csv_logic/projectiles.csv | 6 | TO BE FILLED
+csv_client/effects.csv | 7 | TO BE FILLED
+csv_logic/alliance_badges.csv | 8 | TO BE FILLED
+csv_client/client_globals.csv | 9 | TO BE FILLED
+csv_client/particle_emitters.csv | 10 | TO BE FILLED
+csv_client/health_bars.csv | 11 | TO BE FILLED
+csv_client/music.csv | 12 | TO BE FILLED
+csv_client/credits.csv | 13 | TO BE FILLED
+csv_logic/region.csv | 14 | TO BE FILLED
+csv_logic/locations.csv | 15 | TO BE FILLED
+csv_logic/characters.csv | 16 | TO BE FILLED
+csv_logic/area_effects.csv | 17 | TO BE FILLED
+csv_logic/items.csv | 18 | TO BE FILLED
+csv_logic/maps.csv | 19 | TO BE FILLED
+csv_logic/skills.csv | 20 | TO BE FILLED
+csv_logic/campaign.csv | 21 | TO BE FILLED
+csv_logic/bosses.csv | 22 | TO BE FILLED
+csv_logic/cards.csv | 23 | TO BE FILLED
+csv_client/animations.csv | 24 | TO BE FILLED
+csv_logic/alliance_roles | 25 | TO BE FILLED
+csv_client/tutorial.csv | 26 | TO BE FILLED
+csv_logic/tiles.csv | 27 | TO BE FILLED
+csv_logic/player_thumbnails.csv | 28 | TO BE FILLED
+csv_logic/skins.csv | 29 | TO BE FILLED
+csv_client/faces.csv | 30 | TO BE FILLED
+csv_client/hints.csv | 36 | TO BE FILLED
+csv_logic/milestones.csv | 39 | TO BE FILLED
+csv_logic/messages.csv | 40 | TO BE FILLED
+csv_logic/themes.csv | 41 | TO BE FILLED
+csv_logic/name_colors.csv | 43 | TO BE FILLED
+csv_logic/skin_confs.csv | 44 | TO BE FILLED
+csv_client/shop_items.csv | 45 | TO BE FILLED
+csv_client/color_gradients.csv | 46 | TO BE FILLED
+csv_logic/location_themes.csv | 47 | TO BE FILLED
+csv_logic/game_mode_variations.csv | 48 | TO BE FILLED
+csv_logic/challenges.csv | 49 | TO BE FILLED
+csv_logic/accessories.csv | 50 | TO BE FILLED
+csv_client/local_notifications.csv | 51 | TO BE FILLED
+csv_logic/emotes.csv | 52 | TO BE FILLED
+csv_logic/emote_bundles.csv | 53 | TO BE FILLED
+csv_logic/player_map_environments.csv | 54 | TO BE FILLED
+csv_logic/map_templates.csv | 55 | TO BE FILLED
+csv_logic/seasonal_skin_sections.csv | 56 | TO BE FILLED
+csv_logic/skin_campaigns.csv | 57 | TO BE FILLED
+csv_logic/ranked_ranks.csv | 58 | TO BE FILLED
+csv_logic/ranked_locations.csv | 59 | TO BE FILLED
+csv_logic/carryables.csv | 60 | TO BE FILLED
+csv_logic/gear_levels.csv | 61 | TO BE FILLED
+csv_logic/gear_boosts.csv | 62 | TO BE FILLED
+csv_logic/alliance_league_modes.csv | 63 | TO BE FILLED
+csv_logic/alliance_league_ranks.csv | 64 | TO BE FILLED
+csv_client/bp_purchase_popup.csv | 65 | TO BE FILLED
+csv_client/location_features.csv | 66 | TO BE FILLED
+csv_client/login_calendar_items.csv | 67 | TO BE FILLED
+csv_logic/sprays.csv | 68 | TO BE FILLED
+csv_logic/shop_panel_layouts.csv | 69 | TO BE FILLED
+csv_logic/gear_rarities.csv | 71 | TO BE FILLED
+csv_logic/shop_style_sets.csv | 70 | TO BE FILLED
+csv_client/fame_tiers.csv | 72 | TO BE FILLED
+csv_logic/mastery_levels.csv | 73 | TO BE FILLED
+csv_logic/mastery_hero_confs.csv | 74 | TO BE FILLED
+csv_logic/mastery_points.csv | 75 | TO BE FILLED
+csv_logic/player_titles.csv | 76 | TO BE FILLED
+csv_logic/catalog_collections.csv | 77 | TO BE FILLED
+csv_logic/battle_feats.csv | 78 | TO BE FILLED
+csv_logic/random_rewards.csv | 79 | TO BE FILLED
+csv_logic/random_reward_containers.csv | 80 | TO BE FILLED
+csv_logic/club_piggy_wins.csv | 81 | TO BE FILLED
+csv_logic/club_piggy_levels.csv | 82 | TO BE FILLED
+csv_logic/enumerated_id_lists.csv | 83 | TO BE FILLED
+csv_logic/ad_placements.csv | 84 | TO BE FILLED
+csv_logic/player_frames.csv | 85 | 54.243.0
+csv_logic/skin_rarities.csv | 86 | 54.243.0
+csv_logic/status_effects.csv | 87 | 54.243.0
+csv_logic/ranked_star_rewards.csv | 88 | 54.243.0
+
+
+* Enjoyop still hasn't updated their wiki.
