@@ -1,1 +1,1 @@
-Welcome to the brawl-stars-assets wiki!
+Something here later
