@@ -83,6 +83,9 @@ csv_logic/skin_rarities.csv | 86 | 54.243.0
 csv_logic/status_effects.csv | 87 | 54.243.0
 csv_logic/ranked_star_rewards.csv | 88 | 54.243.0
 csv_logic/collabs.csv | 89 | 55.211.0
+csv_logic/class_archetypes.csv | 90 | TO BE FILLED
+csv_logic/night_market_bundles.csv | 91 | TO BE FILLED
+csv_logic/night_market_items.csv | 92 | TO BE FILLED
 csv_logic/event_slots.csv | 93 | 56.274.0
 
 * Enjoyop still hasn't updated their wiki.
