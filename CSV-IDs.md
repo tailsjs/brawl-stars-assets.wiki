@@ -32,6 +32,7 @@ csv_logic/tiles.csv | 27 | TO BE FILLED
 csv_logic/player_thumbnails.csv | 28 | TO BE FILLED
 csv_logic/skins.csv | 29 | TO BE FILLED
 csv_client/faces.csv | 30 | TO BE FILLED
+csv_logic/pins.csv | 35 | TO BE FILLED
 csv_client/hints.csv | 36 | TO BE FILLED
 csv_logic/milestones.csv | 39 | TO BE FILLED
 csv_logic/messages.csv | 40 | TO BE FILLED
