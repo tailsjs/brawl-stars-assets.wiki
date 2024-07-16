@@ -37,6 +37,7 @@ csv_client/hints.csv | 36 | TO BE FILLED
 csv_logic/milestones.csv | 39 | TO BE FILLED
 csv_logic/messages.csv | 40 | TO BE FILLED
 csv_logic/themes.csv | 41 | TO BE FILLED
+csv_client/links.csv | 42 | TO BE FILLED
 csv_logic/name_colors.csv | 43 | TO BE FILLED
 csv_logic/skin_confs.csv | 44 | TO BE FILLED
 csv_client/shop_items.csv | 45 | TO BE FILLED
