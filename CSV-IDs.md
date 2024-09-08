@@ -65,8 +65,8 @@ csv_client/location_features.csv | 66 | TO BE FILLED
 csv_client/login_calendar_items.csv | 67 | TO BE FILLED
 csv_logic/sprays.csv | 68 | TO BE FILLED
 csv_logic/shop_panel_layouts.csv | 69 | TO BE FILLED
-csv_logic/gear_rarities.csv | 71 | TO BE FILLED
 csv_logic/shop_style_sets.csv | 70 | TO BE FILLED
+csv_logic/gear_rarities.csv | 71 | TO BE FILLED
 csv_client/fame_tiers.csv | 72 | TO BE FILLED
 csv_logic/mastery_levels.csv | 73 | TO BE FILLED
 csv_logic/mastery_hero_confs.csv | 74 | TO BE FILLED
