@@ -1,4 +1,4 @@
-Version: `57.325.0`
+Version: `58.279.0`
 
 CSV file | ID | Since
 -- | -- | --
@@ -90,5 +90,7 @@ csv_logic/night_market_bundles.csv | 91 | TO BE FILLED
 csv_logic/night_market_items.csv | 92 | TO BE FILLED
 csv_logic/event_slots.csv | 93 | 56.274.0
 csv_logic/skin_anim_sequences.csv | 94 | 57.325.0
+csv_logic/intro_flows.csv | 95 | 58.279.0
+csv_logic/trophy_season_reward_levels.csv | 96 | 58.279.0
 
 * Enjoyop still hasn't updated their wiki.
