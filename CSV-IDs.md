@@ -98,5 +98,9 @@ csv_logic/mastery_reward_types.csv | 99 | 59.184.0
 csv_client/availability_window.csv | 100 | 59.184.0
 csv_logic/visual_offer_groupings.csv| 101 | 59.184.0
 csv_logic/collab_game_modes.csv | 102 | 59.184.0
+csv_logic/competitive_pass_tiers.csv | 103 | 60.399.0
+csv_logic/pricepoints.csv | 104 | 60.399.0
+csv_logic/progression_skin_details.csv | 105 | 60.399.0
+csv_logic/string_replacement.csv | 106 | 60.399.0
 
 * Enjoyop still hasn't updated their wiki.
