@@ -1,4 +1,4 @@
-Version: `60.399.0`
+Version: `61.249.0`
 
 CSV file | ID | Since
 -- | -- | --
@@ -102,5 +102,9 @@ csv_logic/competitive_pass_tiers.csv | 103 | 60.399.0
 csv_logic/pricepoints.csv | 104 | 60.399.0
 csv_logic/progression_skin_details.csv | 105 | 60.399.0
 csv_logic/string_replacement.csv | 106 | 60.399.0
+csv_logic/mutation_components.csv | 108 | 61.249.0
+csv_logic/contest_types.csv | 109 | 61.249.0
+csv_logic/skin_albums.csv | 110 | 61.249.0
+csv_logic/event_modifiers.csv | 111 | 61.249.0
 
 * Enjoyop still hasn't updated their wiki.
