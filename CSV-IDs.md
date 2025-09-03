@@ -1,4 +1,4 @@
-Version: `62.250.0`
+Version: `63.265.0`
 
 CSV file | ID | Since
 -- | -- | --
@@ -84,7 +84,7 @@ csv_logic/enumerated_id_lists.csv | 83 | TO BE FILLED
 csv_logic/ad_placements.csv | 84 | TO BE FILLED
 csv_logic/player_frames.csv | 85 | 54.243.0
 csv_logic/skin_rarities.csv | 86 | 54.243.0
-csv_logic/status_effects.csv | 87 | 54.243.0
+csv_logic/status_effects_logic.csv | 87 | 63.265.0
 csv_logic/ranked_star_rewards.csv | 88 | 54.243.0
 csv_logic/collabs.csv | 89 | 55.211.0
 csv_logic/class_archetypes.csv | 90 | TO BE FILLED
@@ -113,10 +113,15 @@ csv_logic/trophy_world_milestones.csv | 112 | 62.250.0
 csv_logic/character_components_logic.csv | 113 | 62.250.0
 csv_logic/trophy_worlds.csv | 114 | 62.250.0
 csv_client/character_components_client.csv | 115 | 62.250.0
+csv_logic/brawler_box_rewards.csv | 116 | 63.265.0
+csv_logic/status_effects_skin.csv | 117 | 63.265.0
+csv_logic/brawler_early_access.csv | 118 | 63.265.0
+
 
 REMOVED
 CSV file | ID | Added | Removed
 -- | -- | -- | --
 csv_logic/mutation_components.csv | 108 | 61.249.0 | 62.250.0
+csv_logic/status_effects.csv | 87 | 54.243.0 | 63.265.0
 
 * Enjoyop still hasn't updated their wiki.
