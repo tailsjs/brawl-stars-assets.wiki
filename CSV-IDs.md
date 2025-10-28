@@ -1,4 +1,4 @@
-Version: `63.265.0`
+Version: `64.226.0`
 
 CSV file | ID | Since
 -- | -- | --
@@ -116,6 +116,11 @@ csv_client/character_components_client.csv | 115 | 62.250.0
 csv_logic/brawler_box_rewards.csv | 116 | 63.265.0
 csv_logic/status_effects_skin.csv | 117 | 63.265.0
 csv_logic/brawler_early_access.csv | 118 | 63.265.0
+csv_logic/roguelite_cards.csv | 119 | 64.226.0
+csv_logic/roguelite_decks.csv | 120 | 64.226.0
+csv_logic/daily_win_track.csv | 121 | 64.226.0
+csv_logic/daily_win_track_type.csv | 123 | 64.226.0
+csv_logic/client_optional/skill_config.csv | 124 | 64.226.0
 
 
 REMOVED
