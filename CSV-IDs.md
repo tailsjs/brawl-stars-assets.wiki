@@ -1,4 +1,4 @@
-Version: `64.226.0`
+Version: `65.165.0`
 
 CSV file | ID | Since
 -- | -- | --
@@ -7,7 +7,7 @@ csv_client/billing_packages.csv | 2 | TO BE FILLED
 csv_logic/globals.csv | 3 | TO BE FILLED
 csv_client/sounds.csv | 4 | TO BE FILLED
 csv_logic/resources.csv | 5 | TO BE FILLED
-csv_logic/projectiles.csv | 6 | TO BE FILLED
+csv_logic/projectiles_skin.csv | 6 | 65.165.0
 csv_client/effects.csv | 7 | TO BE FILLED
 csv_logic/alliance_badges.csv | 8 | TO BE FILLED
 csv_client/client_globals.csv | 9 | TO BE FILLED
@@ -119,8 +119,15 @@ csv_logic/brawler_early_access.csv | 118 | 63.265.0
 csv_logic/roguelite_cards.csv | 119 | 64.226.0
 csv_logic/roguelite_decks.csv | 120 | 64.226.0
 csv_logic/daily_win_track.csv | 121 | 64.226.0
+csv_logic/buddies.csv | 122 | 65.165.0
 csv_logic/daily_win_track_type.csv | 123 | 64.226.0
 csv_logic/client_optional/skill_config.csv | 124 | 64.226.0
+csv_logic/projectiles_logic.csv | 125 | 65.165.0
+csv_logic/buddy_shop.csv | 126 | 65.165.0
+csv_logic/character_conditions.csv | 127 | 65.165.0
+csv_logic/character_actions.csv | 128 | 65.165.0
+csv_logic/vault_products.csv | 129 | 65.165.0
+csv_logic/bp_tail_reward_choices.csv | 130 | 65.165.0
 
 
 REMOVED
@@ -128,5 +135,6 @@ CSV file | ID | Added | Removed
 -- | -- | -- | --
 csv_logic/mutation_components.csv | 108 | 61.249.0 | 62.250.0
 csv_logic/status_effects.csv | 87 | 54.243.0 | 63.265.0
+csv_logic/projectiles.csv | 6 | TO BE FILLED | 65.165.0
 
 * Enjoyop still hasn't updated their wiki.
