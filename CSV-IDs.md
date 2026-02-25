@@ -1,4 +1,4 @@
-Version: `65.165.0`
+Version: `66.262.0`
 
 CSV file | ID | Since
 -- | -- | --
@@ -128,7 +128,13 @@ csv_logic/character_conditions.csv | 127 | 65.165.0
 csv_logic/character_actions.csv | 128 | 65.165.0
 csv_logic/vault_products.csv | 129 | 65.165.0
 csv_logic/bp_tail_reward_choices.csv | 130 | 65.165.0
-
+csv_logic/time_spawns.csv | 131 | 66.262.0
+csv_logic/time_spawn_stages_setup.csv | 132 | 66.262.0
+csv_client/special_rush_event_texts.csv | 133 | 66.262.0
+csv_logic/brawler_trophy_reward_types.csv | 134 | 66.262.0
+csv_logic/brawler_trophy_rewards.csv | 135 | 66.262.0
+csv_logic/total_prestige_rewards.csv | 136 | 66.262.0
+csv_client/intro_spin_block.csv | 137 | 66.262.0
 
 REMOVED
 CSV file | ID | Added | Removed
@@ -136,5 +142,11 @@ CSV file | ID | Added | Removed
 csv_logic/mutation_components.csv | 108 | 61.249.0 | 62.250.0
 csv_logic/status_effects.csv | 87 | 54.243.0 | 63.265.0
 csv_logic/projectiles.csv | 6 | TO BE FILLED | 65.165.0
+
+Doesn't have any CSV ID
+CSV File | Added
+-- | --
+effects_sc_refs.csv | 66.262.0
+particle_emitters_sc_refs.csv | 66.262.0
 
 * Enjoyop still hasn't updated their wiki.
