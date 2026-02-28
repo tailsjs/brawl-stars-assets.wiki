@@ -15,7 +15,7 @@ csv_client/particle_emitters.csv | 10 | TO BE FILLED
 csv_client/health_bars.csv | 11 | TO BE FILLED
 csv_client/music.csv | 12 | TO BE FILLED
 csv_client/credits.csv | 13 | TO BE FILLED
-csv_logic/region.csv | 14 | TO BE FILLED
+csv_logic/regions.csv | 14 | TO BE FILLED
 csv_logic/locations.csv | 15 | TO BE FILLED
 csv_logic/characters.csv | 16 | TO BE FILLED
 csv_logic/area_effects.csv | 17 | TO BE FILLED
@@ -26,7 +26,7 @@ csv_logic/campaign.csv | 21 | TO BE FILLED
 csv_logic/bosses.csv | 22 | TO BE FILLED
 csv_logic/cards.csv | 23 | TO BE FILLED
 csv_client/animations.csv | 24 | TO BE FILLED
-csv_logic/alliance_roles | 25 | TO BE FILLED
+csv_logic/alliance_roles.csv | 25 | TO BE FILLED
 csv_client/tutorial.csv | 26 | TO BE FILLED
 csv_logic/tiles.csv | 27 | TO BE FILLED
 csv_logic/player_thumbnails.csv | 28 | TO BE FILLED
