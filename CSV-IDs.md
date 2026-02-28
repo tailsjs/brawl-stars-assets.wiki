@@ -32,8 +32,8 @@ csv_logic/tiles.csv | 27 | TO BE FILLED
 csv_logic/player_thumbnails.csv | 28 | TO BE FILLED
 csv_logic/skins.csv | 29 | TO BE FILLED
 csv_client/faces.csv | 30 | TO BE FILLED
-csv_client/records.csv | 33 | 62.250.0
-csv_client/record_levels.csv | 34 | 62.250.0
+csv_logic/records.csv | 33 | 62.250.0
+csv_logic/record_levels.csv | 34 | 62.250.0
 csv_logic/pins.csv | 35 | TO BE FILLED
 csv_client/hints.csv | 36 | TO BE FILLED
 csv_logic/milestones.csv | 39 | TO BE FILLED
