@@ -1,4 +1,4 @@
-Version: `66.262.0`
+Version: `67.264.0`
 
 CSV file | ID | Since
 -- | -- | --
@@ -135,6 +135,17 @@ csv_logic/brawler_trophy_reward_types.csv | 134 | 66.262.0
 csv_logic/brawler_trophy_rewards.csv | 135 | 66.262.0
 csv_logic/total_prestige_rewards.csv | 136 | 66.262.0
 csv_client/intro_spin_block.csv | 137 | 66.262.0
+csv_logic/transform_hero_confs.csv | 138 | 67.264.0
+csv_logic/shop_tabs.csv | 139 | 67.264.0
+csv_logic/roguelite_skill_families.csv | 140 | 67.264.0
+csv_logic/swarm_exp_levels.csv | 141 | 67.264.0
+csv_logic/skin_pools.csv | 142 | 67.264.0
+csv_client/oddity_shop_reactions.csv | 143 | 67.264.0
+csv_logic/emote_pools.csv | 144 | 67.264.0
+csv_logic/spray_pools.csv | 145 | 67.264.0
+csv_logic/player_thumbnail_pools.csv | 146 | 67.264.0
+csv_client/buddy_offsets.csv | 147 | 67.264.0
+csv_logic/shop_minor_reward_pools.csv | 148 | 67.264.0
 
 REMOVED
 CSV file | ID | Added | Removed
