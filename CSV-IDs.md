@@ -8,7 +8,6 @@ csv_logic/globals.csv | 3 | TO BE FILLED
 csv_client/sounds.csv | 4 | TO BE FILLED
 csv_logic/resources.csv | 5 | TO BE FILLED
 csv_logic/projectiles_skin.csv | 6 | 65.165.0
-csv_client/effects.csv | 7 | TO BE FILLED
 csv_logic/alliance_badges.csv | 8 | TO BE FILLED
 csv_client/client_globals.csv | 9 | TO BE FILLED
 csv_client/particle_emitters.csv | 10 | TO BE FILLED
@@ -19,7 +18,7 @@ csv_logic/regions.csv | 14 | TO BE FILLED
 csv_logic/locations.csv | 15 | TO BE FILLED
 csv_logic/characters.csv | 16 | TO BE FILLED
 csv_logic/area_effects_skin.csv | 17 | TO BE FILLED
-csv_logic/items.csv | 18 | TO BE FILLED
+csv_logic/items_skin.csv | 18 | TO BE FILLED
 csv_logic/maps.csv | 19 | TO BE FILLED
 csv_logic/skills.csv | 20 | TO BE FILLED
 csv_logic/campaign.csv | 21 | TO BE FILLED
@@ -110,9 +109,9 @@ csv_logic/contest_types.csv | 109 | 61.249.0
 csv_logic/skin_albums.csv | 110 | 61.249.0
 csv_logic/event_modifiers.csv | 111 | 61.249.0
 csv_logic/trophy_world_milestones.csv | 112 | 62.250.0
-csv_logic/character_components_logic.csv | 113 | 62.250.0
+csv_logic/components_logic.csv | 113 | 69.230.0
 csv_logic/trophy_worlds.csv | 114 | 62.250.0
-csv_client/character_components_client.csv | 115 | 62.250.0
+csv_client/components_client.csv | 115 | 69.230.0
 csv_logic/brawler_box_rewards.csv | 116 | 63.265.0
 csv_logic/status_effects_skin.csv | 117 | 63.265.0
 csv_logic/brawler_early_access.csv | 118 | 63.265.0
@@ -124,8 +123,8 @@ csv_logic/daily_win_track_type.csv | 123 | 64.226.0
 csv_logic/client_optional/skill_config.csv | 124 | 64.226.0
 csv_logic/projectiles_logic.csv | 125 | 65.165.0
 csv_logic/buddy_shop.csv | 126 | 65.165.0
-csv_logic/character_conditions.csv | 127 | 65.165.0
-csv_logic/character_actions.csv | 128 | 65.165.0
+csv_logic/conditions.csv | 127 | 69.230.0
+csv_logic/actions.csv | 128 | 69.230.0
 csv_logic/vault_products.csv | 129 | 65.165.0
 csv_logic/bp_tail_reward_choices.csv | 130 | 65.165.0
 csv_logic/time_spawns.csv | 131 | 66.262.0
@@ -148,6 +147,12 @@ csv_client/buddy_offsets.csv | 147 | 67.264.0
 csv_logic/shop_minor_reward_pools.csv | 148 | 67.264.0
 csv_logic/drop_rates.csv | 149 | 68.250.0
 csv_logic/area_effects_logic.csv | 150 | 68.250.0
+csv_logic/brawler_rarities.csv | 151 | 69.230.0
+csv_logic/companion_triggers.csv | 152 | 69.230.0
+csv_logic/boss_quiz.csv | 153 | 69.230.0
+csv_logic/items_logic.csv | 154 | 69.230.0
+csv_client/companion_emotion_visuals.csv | 155 | 69.230.0
+csv_logic/boss_quiz_odd.csv | 156 | 69.230.0
 
 REMOVED
 CSV file | ID | Added | Removed
@@ -156,6 +161,12 @@ csv_logic/mutation_components.csv | 108 | 61.249.0 | 62.250.0
 csv_logic/status_effects.csv | 87 | 54.243.0 | 63.265.0
 csv_logic/projectiles.csv | 6 | TO BE FILLED | 65.165.0
 csv_logic/area_effects.csv | 17 | TO BE FILLED | 68.250.0
+csv_client/effects.csv | 7 | TO BE FILLED | 69.230.0
+csv_logic/items.csv | 18 | TO BE FILLED | 69.230.0
+csv_logic/character_components_logic.csv | 113 | 62.250.0 | 69.230.0
+csv_client/character_components_client.csv | 115 | 62.250.0 | 69.230.0
+csv_logic/character_conditions.csv | 127 | 65.165.0 | 69.230.0
+csv_logic/character_actions.csv | 128 | 65.165.0 | 69.230.0
 
 Doesn't have any CSV ID
 CSV File | Added
