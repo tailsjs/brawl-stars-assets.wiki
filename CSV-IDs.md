@@ -1,4 +1,4 @@
-Version: `69.230.0`
+Version: `70.648.0`
 
 CSV file | ID | Since
 -- | -- | --
@@ -90,7 +90,6 @@ csv_logic/class_archetypes.csv | 90 | TO BE FILLED
 csv_logic/night_market_bundles.csv | 91 | TO BE FILLED
 csv_logic/night_market_items.csv | 92 | TO BE FILLED
 csv_logic/event_slots.csv | 93 | 56.274.0
-csv_logic/skin_anim_sequences.csv | 94 | 57.325.0
 csv_logic/intro_flows.csv | 95 | 58.279.0
 csv_logic/trophy_season_reward_levels.csv | 96 | 58.279.0
 csv_logic/club_piggy_types.csv | 97 | 59.184.0
@@ -133,7 +132,6 @@ csv_client/special_rush_event_texts.csv | 133 | 66.262.0
 csv_logic/brawler_trophy_reward_types.csv | 134 | 66.262.0
 csv_logic/brawler_trophy_rewards.csv | 135 | 66.262.0
 csv_logic/total_prestige_rewards.csv | 136 | 66.262.0
-csv_client/intro_spin_block.csv | 137 | 66.262.0
 csv_logic/transform_hero_confs.csv | 138 | 67.264.0
 csv_logic/shop_tabs.csv | 139 | 67.264.0
 csv_logic/roguelite_skill_families.csv | 140 | 67.264.0
@@ -153,8 +151,15 @@ csv_logic/boss_quiz.csv | 153 | 69.230.0
 csv_logic/items_logic.csv | 154 | 69.230.0
 csv_client/companion_emotion_visuals.csv | 155 | 69.230.0
 csv_logic/boss_quiz_odd.csv | 156 | 69.230.0
+csv_logic/map_spawn_points.csv | 157 | 70.648.0
+csv_logic/mega_showdown_events.csv | 158 | 70.648.0
+csv_client/ranked_role_suggestions.csv | 159 | 70.648.0
+csv_client/skills_skin.csv | 160 | 70.648.0
+csv_client/skill_info_stats.csv | 161 | 70.648.0
+csv_logic/ranked_season_rank_rewards.csv | 162 | 70.648.0
 
-REMOVED
+
+### REMOVED
 CSV file | ID | Added | Removed
 -- | -- | -- | --
 csv_logic/mutation_components.csv | 108 | 61.249.0 | 62.250.0
@@ -167,11 +172,15 @@ csv_logic/character_components_logic.csv | 113 | 62.250.0 | 69.230.0
 csv_client/character_components_client.csv | 115 | 62.250.0 | 69.230.0
 csv_logic/character_conditions.csv | 127 | 65.165.0 | 69.230.0
 csv_logic/character_actions.csv | 128 | 65.165.0 | 69.230.0
+csv_client/intro_spin_block.csv | 137 | 66.262.0 | 70.648.0
+csv_logic/skin_anim_sequences.csv | 94 | 57.325.0 | 70.648.0
 
-Doesn't have any CSV ID
+
+### Doesn't have any CSV ID
 CSV File | Added
 -- | --
 effects_sc_refs.csv | 66.262.0
 particle_emitters_sc_refs.csv | 66.262.0
+
 
 * Enjoyop still hasn't updated their wiki.
